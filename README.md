@@ -5,7 +5,7 @@
 [![Open Source Helpers](https://www.codetriage.com/google/ground-android/badges/users.svg)](https://www.codetriage.com/google/ground-android)
 
 Ground is an open-source, map-first data collection and analysis platform built
-to seamlessly connect the offline world with cloud-based storage and
+to seamlessly connect the offline world with cloud-based storage ands
 computation. The platform consists of a web app for data management and an
 Android app for offline data collection. Our goal is to provide a "just right"
 data collection solution that meets the needs of community organizers,
