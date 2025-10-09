@@ -12,7 +12,7 @@ data collection solution that meets the needs of community organizers,
 conservationists, humanitarian workers, and researchers addressing some of
 today's most pressing issues.
 
-**Note:** Ground is not an officially supported Google product, and is developed
+**Note:** Ground is not an officially supported Google product, and is developead
 on a best-effort basis.
 
 You can learn more about Ground on the [project
