@@ -23,4 +23,4 @@ website](https://google.github.io/ground-platform).
 We'd love to accept your patches and contributions to this project. For more
 information, including details on the required Contributor License Agreement
 (CLA), code reviews, and environment setup, see
-[Contributing to Ground for Android](CONTRIBUTING.md). 
+[Contributing to Ground for Android](CONTRIBUTING.md). s
