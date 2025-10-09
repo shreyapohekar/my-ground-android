@@ -15,7 +15,7 @@ today's most pressing issues.
 **Note:** Ground is not an officially supported Google product, and is developed
 on a best-effort basis.
 
-You can learn more about Ground on the [project
+You can learn more about Ground on the [projecta
 website](https://google.github.io/ground-platform).
 
 ## Contributing
