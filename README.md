@@ -17,7 +17,7 @@ on a best-effort basis.
 
 You can learn more about Ground on the [project
 website](https://google.github.io/ground-platform).
-
+a
 ## Contributing
 
 We'd love to accept your patches and contributions to this project. For more
