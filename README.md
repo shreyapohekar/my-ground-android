@@ -13,7 +13,7 @@ conservationists, humanitarian workers, and researchers addressing some of
 today's most pressing issues.
 
 **Note:** Ground is not an officially supported Google product, and is developed
-on a best-effort basis.
+on a best-effort basis.a
 
 You can learn more about Ground on the [project
 website](https://google.github.io/ground-platform).
